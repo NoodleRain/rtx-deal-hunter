@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-01T16:05:23.423Z",
+ "generated": "2026-12-02T15:08:10.710Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -11,28 +11,28 @@
    "detail": "No BESTBUY_API_KEY secret set. See README."
   },
   {
+   "id": "page:www.bhphotovideo.com",
+   "name": "www.bhphotovideo.com",
+   "status": "blocked",
+   "detail": "0/12 pages read"
+  },
+  {
    "id": "page:www.hp.com",
    "name": "www.hp.com",
    "status": "error",
    "detail": "0/1 pages read"
   },
   {
-   "id": "page:www.dell.com",
-   "name": "www.dell.com",
+   "id": "page:www.newegg.com",
+   "name": "www.newegg.com",
    "status": "blocked",
    "detail": "0/1 pages read"
-  },
-  {
-   "id": "wayback",
-   "name": "Wayback Machine (past prices)",
-   "status": "ok",
-   "detail": "1 past prices for 1/15 laptops checked this run"
   }
  ],
  "stats": {
   "items": 15,
   "newItems": 0,
-  "newPrices": 1
+  "newPrices": 0
  },
  "items": [
   {
@@ -52,11 +52,11 @@
    "panel": "IPS",
    "hz": 165,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -84,11 +84,11 @@
      "source": "Wayback Machine snapshot"
     }
    ],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 1
   },
@@ -110,11 +110,11 @@
    "panel": "OLED",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -137,11 +137,11 @@
    "panel": "OLED",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -167,11 +167,11 @@
    "hz": 240,
    "weight": 2.71,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -193,11 +193,11 @@
    "panel": "OLED",
    "hz": 165,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -218,11 +218,11 @@
    "panel": "OLED",
    "hz": 165,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -243,11 +243,11 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -270,11 +270,11 @@
    "hz": 180,
    "weight": 2.1,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -295,11 +295,11 @@
    "panel": "Mini-LED",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -320,11 +320,11 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -345,11 +345,11 @@
    "panel": "IPS",
    "hz": 165,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -394,11 +394,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-01T16:05:23.423Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-01T16:05:23.423Z",
-   "failCount": 37,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 38,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   },
@@ -421,11 +421,11 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-11-30T22:34:49.020Z",
+   "checkedAt": "2026-12-02T15:08:10.710Z",
    "checkStatus": "blocked",
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-11-30T22:34:49.020Z",
-   "failCount": 13,
+   "lastAttemptAt": "2026-12-02T15:08:10.710Z",
+   "failCount": 14,
    "backfilledAt": "2026-12-01T16:05:23.423Z",
    "backfillFound": 0
   }
