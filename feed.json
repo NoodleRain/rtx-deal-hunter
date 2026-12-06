@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-06T11:53:57.211Z",
+ "generated": "2026-12-06T20:30:28.864Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -382,11 +382,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-06T11:53:57.211Z",
+   "checkedAt": "2026-12-06T20:30:28.864Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-06T11:53:57.211Z",
-   "failCount": 46,
+   "lastAttemptAt": "2026-12-06T20:30:28.864Z",
+   "failCount": 47,
    "backfilledAt": "2026-12-04T20:50:27.364Z",
    "backfillFound": 0
   },
