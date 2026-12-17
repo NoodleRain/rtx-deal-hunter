@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-17T13:03:23.284Z",
+ "generated": "2026-12-17T19:44:49.762Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -9,12 +9,6 @@
    "name": "Best Buy API",
    "status": "off",
    "detail": "No BESTBUY_API_KEY secret set. See README."
-  },
-  {
-   "id": "page:www.bhphotovideo.com",
-   "name": "www.bhphotovideo.com",
-   "status": "blocked",
-   "detail": "0/12 pages read"
   },
   {
    "id": "page:www.hp.com",
@@ -25,14 +19,14 @@
   {
    "id": "page:www.dell.com",
    "name": "www.dell.com",
-   "status": "no-price",
+   "status": "blocked",
    "detail": "0/1 pages read"
   },
   {
-   "id": "page:www.newegg.com",
-   "name": "www.newegg.com",
-   "status": "blocked",
-   "detail": "0/1 pages read"
+   "id": "wayback",
+   "name": "Wayback Machine (past prices)",
+   "status": "partial",
+   "detail": "0 past prices for 0/14 laptops checked this run"
   }
  ],
  "stats": {
@@ -63,7 +57,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -121,7 +115,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -148,7 +142,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -178,7 +172,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -204,7 +198,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -229,7 +223,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -254,7 +248,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -281,7 +275,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -306,7 +300,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -331,7 +325,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -356,7 +350,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -374,12 +368,12 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-12-17T13:03:23.284Z",
-   "checkStatus": "no-price",
-   "checkDetail": "No machine-readable price on the page",
-   "lastAttemptAt": "2026-12-17T13:03:23.284Z",
-   "failCount": 37,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "checkedAt": "2026-12-17T19:44:49.762Z",
+   "checkStatus": "blocked",
+   "checkDetail": "Retailer blocked automated access (HTTP 403)",
+   "lastAttemptAt": "2026-12-17T19:44:49.762Z",
+   "failCount": 38,
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -400,12 +394,12 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-17T13:03:23.284Z",
+   "checkedAt": "2026-12-17T19:44:49.762Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-17T13:03:23.284Z",
-   "failCount": 66,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "lastAttemptAt": "2026-12-17T19:44:49.762Z",
+   "failCount": 67,
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
   {
@@ -432,7 +426,7 @@
    "checkDetail": "Retailer blocked automated access (HTTP 403)",
    "lastAttemptAt": "2026-12-17T13:03:23.284Z",
    "failCount": 26,
-   "backfilledAt": "2026-12-14T14:04:29.762Z",
+   "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   }
  ]
