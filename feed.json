@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-17T00:04:54.553Z",
+ "generated": "2026-12-17T05:51:44.761Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -362,11 +362,11 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-12-17T00:04:54.553Z",
+   "checkedAt": "2026-12-17T05:51:44.761Z",
    "checkStatus": "no-price",
    "checkDetail": "No machine-readable price on the page",
-   "lastAttemptAt": "2026-12-17T00:04:54.553Z",
-   "failCount": 35,
+   "lastAttemptAt": "2026-12-17T05:51:44.761Z",
+   "failCount": 36,
    "backfilledAt": "2026-12-14T14:04:29.762Z",
    "backfillFound": 0
   },
@@ -388,11 +388,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-17T00:04:54.553Z",
+   "checkedAt": "2026-12-17T05:51:44.761Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-17T00:04:54.553Z",
-   "failCount": 64,
+   "lastAttemptAt": "2026-12-17T05:51:44.761Z",
+   "failCount": 65,
    "backfilledAt": "2026-12-14T14:04:29.762Z",
    "backfillFound": 0
   },
