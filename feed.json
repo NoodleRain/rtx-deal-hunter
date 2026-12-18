@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-17T19:44:49.762Z",
+ "generated": "2026-12-18T00:35:01.580Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -15,18 +15,6 @@
    "name": "www.hp.com",
    "status": "error",
    "detail": "0/1 pages read"
-  },
-  {
-   "id": "page:www.dell.com",
-   "name": "www.dell.com",
-   "status": "blocked",
-   "detail": "0/1 pages read"
-  },
-  {
-   "id": "wayback",
-   "name": "Wayback Machine (past prices)",
-   "status": "partial",
-   "detail": "0 past prices for 0/14 laptops checked this run"
   }
  ],
  "stats": {
@@ -394,11 +382,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-17T19:44:49.762Z",
+   "checkedAt": "2026-12-18T00:35:01.580Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-17T19:44:49.762Z",
-   "failCount": 67,
+   "lastAttemptAt": "2026-12-18T00:35:01.580Z",
+   "failCount": 68,
    "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
