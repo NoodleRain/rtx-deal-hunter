@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-20T04:59:42.214Z",
+ "generated": "2026-12-20T12:15:22.248Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -14,12 +14,6 @@
    "id": "page:www.hp.com",
    "name": "www.hp.com",
    "status": "error",
-   "detail": "0/1 pages read"
-  },
-  {
-   "id": "page:www.dell.com",
-   "name": "www.dell.com",
-   "status": "blocked",
    "detail": "0/1 pages read"
   }
  ],
@@ -388,11 +382,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-20T04:59:42.214Z",
+   "checkedAt": "2026-12-20T12:15:22.248Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-20T04:59:42.214Z",
-   "failCount": 76,
+   "lastAttemptAt": "2026-12-20T12:15:22.248Z",
+   "failCount": 77,
    "backfilledAt": "2026-12-17T19:44:49.762Z",
    "backfillFound": 0
   },
