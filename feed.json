@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-22T10:12:48.536Z",
+ "generated": "2026-12-22T19:19:28.901Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -14,6 +14,12 @@
    "id": "page:www.hp.com",
    "name": "www.hp.com",
    "status": "error",
+   "detail": "0/1 pages read"
+  },
+  {
+   "id": "page:www.dell.com",
+   "name": "www.dell.com",
+   "status": "no-price",
    "detail": "0/1 pages read"
   }
  ],
@@ -356,11 +362,11 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-12-21T15:19:55.225Z",
-   "checkStatus": "blocked",
-   "checkDetail": "Retailer blocked automated access (HTTP 403)",
-   "lastAttemptAt": "2026-12-21T15:19:55.225Z",
-   "failCount": 42,
+   "checkedAt": "2026-12-22T19:19:28.901Z",
+   "checkStatus": "no-price",
+   "checkDetail": "No machine-readable price on the page",
+   "lastAttemptAt": "2026-12-22T19:19:28.901Z",
+   "failCount": 43,
    "backfilledAt": "2026-12-20T21:36:33.489Z",
    "backfillFound": 0
   },
@@ -382,11 +388,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-22T10:12:48.536Z",
+   "checkedAt": "2026-12-22T19:19:28.901Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-22T10:12:48.536Z",
-   "failCount": 83,
+   "lastAttemptAt": "2026-12-22T19:19:28.901Z",
+   "failCount": 84,
    "backfilledAt": "2026-12-20T21:36:33.489Z",
    "backfillFound": 0
   },
