@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-23T01:24:31.680Z",
+ "generated": "2026-12-23T09:58:47.186Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -11,27 +11,9 @@
    "detail": "No BESTBUY_API_KEY secret set. See README."
   },
   {
-   "id": "page:www.bhphotovideo.com",
-   "name": "www.bhphotovideo.com",
-   "status": "blocked",
-   "detail": "0/12 pages read"
-  },
-  {
    "id": "page:www.hp.com",
    "name": "www.hp.com",
    "status": "error",
-   "detail": "0/1 pages read"
-  },
-  {
-   "id": "page:www.dell.com",
-   "name": "www.dell.com",
-   "status": "blocked",
-   "detail": "0/1 pages read"
-  },
-  {
-   "id": "page:www.newegg.com",
-   "name": "www.newegg.com",
-   "status": "blocked",
    "detail": "0/1 pages read"
   }
  ],
@@ -400,11 +382,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-23T01:24:31.680Z",
+   "checkedAt": "2026-12-23T09:58:47.186Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-23T01:24:31.680Z",
-   "failCount": 85,
+   "lastAttemptAt": "2026-12-23T09:58:47.186Z",
+   "failCount": 86,
    "backfilledAt": "2026-12-20T21:36:33.489Z",
    "backfillFound": 0
   },
