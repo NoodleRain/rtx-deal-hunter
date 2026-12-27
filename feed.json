@@ -1,7 +1,7 @@
 {
  "format": "rtx-deal-hunter-feed",
  "version": 2,
- "generated": "2026-12-27T05:44:42.623Z",
+ "generated": "2026-12-27T13:16:00.685Z",
  "schedule": "Every 3 hours via GitHub Actions",
  "sources": [
   {
@@ -19,14 +19,8 @@
   {
    "id": "page:www.dell.com",
    "name": "www.dell.com",
-   "status": "no-price",
+   "status": "blocked",
    "detail": "0/1 pages read"
-  },
-  {
-   "id": "wayback",
-   "name": "Wayback Machine (past prices)",
-   "status": "partial",
-   "detail": "0 past prices for 0/14 laptops checked this run"
   }
  ],
  "stats": {
@@ -368,11 +362,11 @@
    "panel": "IPS",
    "hz": 240,
    "history": [],
-   "checkedAt": "2026-12-27T05:44:42.623Z",
-   "checkStatus": "no-price",
-   "checkDetail": "No machine-readable price on the page",
-   "lastAttemptAt": "2026-12-27T05:44:42.623Z",
-   "failCount": 52,
+   "checkedAt": "2026-12-27T13:16:00.685Z",
+   "checkStatus": "blocked",
+   "checkDetail": "Retailer blocked automated access (HTTP 403)",
+   "lastAttemptAt": "2026-12-27T13:16:00.685Z",
+   "failCount": 53,
    "backfilledAt": "2026-12-27T05:44:42.623Z",
    "backfillFound": 0
   },
@@ -394,11 +388,11 @@
    "hz": 240,
    "coolingNote": "Vapor chamber, liquid metal, self-cleaning fans",
    "history": [],
-   "checkedAt": "2026-12-27T05:44:42.623Z",
+   "checkedAt": "2026-12-27T13:16:00.685Z",
    "checkStatus": "error",
    "checkDetail": "Timed out",
-   "lastAttemptAt": "2026-12-27T05:44:42.623Z",
-   "failCount": 98,
+   "lastAttemptAt": "2026-12-27T13:16:00.685Z",
+   "failCount": 99,
    "backfilledAt": "2026-12-27T05:44:42.623Z",
    "backfillFound": 0
   },
